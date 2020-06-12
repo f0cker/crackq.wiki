@@ -1,4 +1,4 @@
-##Acknowledgements
+## Acknowledgements
 
 Thanks to everyone that helped testing CrackQ:
 
