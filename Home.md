@@ -7,8 +7,11 @@ A Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system
 ## CrackQ Dashboard
 ![CrackQ Dashboard](https://github.com/f0cker/crackq/blob/master/docs/crackq_dash.jpg)
 
-## Sample Report Image 
+## Sample Report Images 
 ![Password analysis report Geo-location chart](https://github.com/f0cker/crackq/blob/master/docs/password_analysis.png)
+
+![Password analysis report Top 10 passwords based on City names](https://github.com/f0cker/crackq/blob/master/docs/password_chart.png)
+
 ## Feature List
 
 * LDAP or SAML2 Authentication
