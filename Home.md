@@ -1,5 +1,5 @@
-# CrackQ
-![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_medium.png)
+>
+> ![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_medium.png)
 ***
 
 Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system. 
