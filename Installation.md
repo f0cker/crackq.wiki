@@ -91,7 +91,7 @@ Or
 **Installation**
 --------------
 
-When you have finished the initial configuration you then need to run the install script. It requires just one argument which is your preferred driver/os setup:
+When you have finished the pre-installation you then need to run the install script. It requires just one argument which is your preferred driver/os setup:
 
 ```
 sudo ./install.sh docker/opencl/ubuntu
