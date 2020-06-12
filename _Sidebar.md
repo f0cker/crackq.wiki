@@ -1,0 +1,1 @@
+[Installation](https://github.com/f0cker/crackq/wiki/Installation)
