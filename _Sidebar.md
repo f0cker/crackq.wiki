@@ -8,3 +8,4 @@
 * [Admin Guide](https://github.com/f0cker/crackq/wiki/Admin-Guide)
 * [Troubleshooting](https://github.com/f0cker/crackq/wiki/Troubleshooting)
 * [Contributing](https://github.com/f0cker/crackq/wiki/Contributing)
+* [Updating](https://github.com/f0cker/crackq/wiki/Updating)
