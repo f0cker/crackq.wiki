@@ -1,6 +1,7 @@
 Install Guide
 ============
 
+
 Pre-installation
 ----------------
 
@@ -21,6 +22,8 @@ This tool has the following requirements:
 
 It is recommended to have a hefty server build with ample RAM/CPU power. However, the application has been tested on a VM with 8 cores and 4GB RAM so there should not be any issues with resources given that the server will need a good amount of resources for cracking anyway.
 
+Install
+----------------
 
 Install all requirements, namely docker, docker-compose and your choice of drivers.
 
