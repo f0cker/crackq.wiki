@@ -1,0 +1,38 @@
+**Troubleshooting**
+---------------
+
+```
+ERROR: The Compose file './docker-compose.nvidia.yml' is invalid because:
+Unsupported config option for services.crackq: 'runtime'
+```
+This is due to the version of docker installed, you probably skipped step 1 and installed from the OS repo ;)
+
+```
+ERROR: for crackq  Cannot create container for service crackq: Unknown runtime specified nvidia
+```
+Install the NVidia container toolkit and runtime: https://github.com/NVIDIA/nvidia-docker
+
+```
+crackq      | FileNotFoundError: [Errno 2] No such file or directory: '/var/crackq/files/hashm_dict.json'
+```
+
+This is because you haven't run the benchmark script (see above), the benchmark creates a file listing all supported hashtypes and their benchmark speed into a file, which is needed by CrackQ. In a pinch you can ask it to copy the default benchmark file, but this is obviously not a good choice as all the brain callibration will be off.
+
+```
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError)
+```
+If you see SQL related error it's most likely due to an outdated SQL schema, I've made changes to the user model a couple of times since release. To resolve this, just delete the sqlite DB at /var/crackq/files/crackqdb/sqlite and a new one will be created automatically when you restart the container. I will be adding DB migration in a future update which will handle any schema changes automagically.
+
+
+If you have any issues and need to debug from within one of the containers, the container names are:
+
+nginx,
+crackq,
+redis,
+ldap.crackq.org,
+
+You can drop to a shell within the container using:
+
+```
+sudo docker exec -it crackq /bin/bash
+```
