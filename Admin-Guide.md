@@ -1,6 +1,6 @@
 **Admin Guide**
 
-![Docker Diagram](docs/docker_diagram.jpg)
+![Docker Diagram](https://github.com/f0cker/crackq/blob/master/docs/docker_diagram.jpg)
 
 To start the application use the following
 
