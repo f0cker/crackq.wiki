@@ -5,7 +5,7 @@ Install Guide
 Pre-installation
 ----------------
 
-**Requirements**
+**Dependencies**
 
 This tool has the following requirements:
 
@@ -22,12 +22,11 @@ This tool has the following requirements:
 
 It is recommended to have a hefty server build with ample RAM/CPU power. However, the application has been tested on a VM with 8 cores and 4GB RAM so there should not be any issues with resources given that the server will need a good amount of resources for cracking anyway.
 
-Steps
-------
+**Pre-install Steps**
 
-Install all requirements, namely docker, docker-compose and your choice of drivers.
+Install all requirements, namely docker, docker-compose and your choice of drivers. Below I have described the process to install on either CentOS or Ubuntu.
 
-**Install on CentOS**
+**Install Docker CE on CentOS**
 
 ```
 sudo yum install -y epel-release
@@ -43,7 +42,8 @@ sudo yum install docker-ce docker-ce-cli containerd.io
 
 **NOTE: Nvidia runtime support is required, so this is the reason for using the latest version from the repo above. It's not supported in the version from the Ubuntu repo, at the time of writing. Same goes for docker-compose**
 
-**Install on Ubuntu**
+
+**Install Docker CE on Ubuntu**
 
 Guide taken from here here: https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository:
 
@@ -63,14 +63,15 @@ sudo apt-get update
 sudo apt-get install docker-ce
 ```
 
-Install docker-compose (see here for latest version https://docs.docker.com/compose/install/#install-compose):
+**Install docker-compose**
+See here for latest version https://docs.docker.com/compose/install/#install-compose.
 
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 ```
 
-**Drivers**
+**Install Drivers**
 
 To Install OpenCL drivers follow the guide here:
 https://github.com/intel/compute-runtime/blob/master/documentation/BUILD_Centos.md
@@ -80,8 +81,7 @@ Or
 For Nvidia you will need the nvidia container runtime package installed. Follow the steps here:
 https://github.com/NVIDIA/nvidia-docker
 
-**Ubuntu**
-
+**Ubuntu Nvidia Runtime Install**
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
 curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
@@ -92,8 +92,7 @@ sudo systemctl restart docker
 sudo apt-get install nvidia-container-runtime
 ```
 
-**CentOS**
-
+**CentOS Nvidia Runtime Install**
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
 curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.repo | sudo tee /etc/yum.repos.d/nvidia-docker.repo
