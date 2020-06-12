@@ -1,11 +1,11 @@
 
-> > > ![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_medium.png)
+![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_medium.png)
 ***
 
 A Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system.
 
 ## CrackQ Dashboard
-![CrackQ Dashboard](docs/crackq_dash.jpg)
+![CrackQ Dashboard](https://github.com/f0cker/crackq/blob/master/docs/crackq_dash.jpg)
 
 ## Sample Report Image 
 ![Password analysis report Geo-location chart](https://github.com/f0cker/crackq/blob/master/docs/password_analysis.png)
