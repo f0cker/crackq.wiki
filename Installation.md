@@ -27,7 +27,7 @@ Steps
 
 Install all requirements, namely docker, docker-compose and your choice of drivers.
 
-**CentOS**
+**Install on CentOS**
 
 ```
 sudo yum install -y epel-release
@@ -43,7 +43,7 @@ sudo yum install docker-ce docker-ce-cli containerd.io
 
 **NOTE: Nvidia runtime support is required, so this is the reason for using the latest version from the repo above. It's not supported in the version from the Ubuntu repo, at the time of writing. Same goes for docker-compose**
 
-**Ubuntu**
+**Install on Ubuntu**
 
 Guide taken from here here: https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository:
 
