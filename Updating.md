@@ -1,3 +1,5 @@
+Use the advice on this page with caution until the project is out of Beta stage.
+
 To update an existing installation without rebuilding the images fully you can use the following commands. This will just update hashcat and the crackq backend, not the GUI, but it will give you the all the latest hashcat algorithms if you're using the bleeding edge version of hashcat in the config (default until Hashcat 6 is released):
 
 ```$docker-compose -f docker-compose.xxx.yml up --build --force-recreate```
