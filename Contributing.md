@@ -14,6 +14,8 @@ Otherwise look in the Project Roadmap, there are plenty of tasks in there, both 
 
 Documentation is in the NumPy style mostly, but it needs a lot of work before it can be used to generate complete documentation.
 
+String interpolation uses the '{}'.format(var) style, but logging/logger should be used for printing debug output.
+
 # GUI Development
 
 I have a private Git repo with the Vue JS front-end. I haven’t released it publicly yet, and haven’t decided if I will to be honest and keep that obscurity. If you are interested in helping with development I can give you access to this, but for now I think I will keep it private.
