@@ -103,4 +103,4 @@ OR
 sudo ./install.sh docker/nvidia/centos
 ```
 
-After this the docker images will be built. However, some configuration is needed before launching. See [Configuration](https://github.com/f0cker/crackq/wiki/Configuration)) page.
+After this the docker images will be built. However, some configuration is needed before launching. See [Configuration](https://github.com/f0cker/crackq/wiki/Configuration) page.
