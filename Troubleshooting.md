@@ -1,4 +1,4 @@
-# Troubleshooting
+## Troubleshooting
 ```
 ERROR: The Compose file './docker-compose.nvidia.yml' is invalid because:
 Unsupported config option for services.crackq: 'runtime'
@@ -22,7 +22,7 @@ sqlalchemy.exc.OperationalError: (sqlite3.OperationalError)
 If you see SQL related error it's most likely due to an outdated SQL schema, I've made changes to the user model a couple of times since release. To resolve this, just delete the sqlite DB at /var/crackq/files/crackqdb/sqlite and a new one will be created automatically when you restart the container. I will be adding DB migration in a future update which will handle any schema changes automagically.
 
 
-# Debugging
+## Debugging
 
 If you have any issues and need to debug from within one of the containers, the container names are:
 
