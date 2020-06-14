@@ -3,26 +3,31 @@
 
 **CrackQ Config**
 
-Before running the application for the first time the config *crackq.conf* file will need to be completed relevant to the installation environment, setting the paths to the required files for cracking. The following changes are mandator for the tool to run successfully:
+Before running the application for the first time the config *crackq.conf* file will need to be completed relevant to the installation environment, setting the paths to the required files for cracking. The following changes are required before running the application for the first time:
 
 ```
 [wordlists]
 leaks: /var/crackq/files/leaks.txt
-
-[files]
-log_dir: /var/crackq/logs/
-
-[redis]
-host: redis
-port: 6379
-#password: s0m3s3cr3tpwd
-
 ```
 The default hashcat rules will be automatically setup and included within the config file.
 
-You will also want to change the application's secret key under [app] SECRET_KEY.
+You will also want to change the application's secret keys under [app]:
 
-Put your wordlists in /var/crackq/files, copy the config file to here:
+
+```
+[app]
+SECRET_KEY: sz7UWKnhfyOT--HqFdd4fKCtiJBXuxghIGCkuncUERE
+HMAC_SALT: 166455749188879049057922106953234148161
+BRAIN_PASS: 243951163586161906946308057438523291264
+```
+
+You can use the following commands to generate secure keys:
+
+*python3 -c 'import secrets; print(secrets.token_urlsafe())'*
+
+*python3 -c 'import secrets; print(secrets.SystemRandom().getrandbits(128))'*
+
+Put your wordlists in /var/crackq/files, then move your modified config file to here:
 
 *cp ./crackq.conf /var/crackq/files/*
 
