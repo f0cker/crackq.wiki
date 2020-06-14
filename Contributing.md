@@ -18,7 +18,7 @@ String interpolation uses the '{}'.format(var) style, but logging/logger should 
 
 # GUI Development
 
-I have a private Git repo with the Vue JS front-end. I haven’t released it publicly yet, and haven’t decided if I will to be honest and keep that obscurity. If you are interested in helping with development I can give you access to this, but for now I think I will keep it private.
+I have a private Git repo with the Vue JS front-end. I haven’t released it publicly yet, but I will be releasing it soon. In the meantime, if you need access to it just ping me a message and I will allow you access to the Gitlab repo.
 
 # Development Environment
 
