@@ -75,15 +75,13 @@ You are now ready to launch the application using the containers you just built,
 sudo docker-compose -f docker-compose.nvidia.yml up --build
 ```
 
-You can daemonize with the following command:
+Or you can daemonize with the following command:
 
 ```
 sudo docker-compose -f docker-compose.nvidia.yml up -d
 ```
 
-There are multiple docker-compose files to choose from, the above is for a setup using Nvidia, though you could alternatively use docker-compose.opencl.yml, docker-compose.amd.yml or docker-compose.dev.yml depending on your setup.
-
-If you don't need the OpenLDAP container comment that out of the docker-compose.xxx.yml file.
+There are multiple docker-compose files to choose from, the above is for a setup using Nvidia, though you could alternatively use docker-compose.opencl.yml, docker-compose.amd.yml or docker-compose.dev.yml depending on your setup. Compose files with *wldapserver* will additionally boot the OpenLDAP container.
 
 **Benchmark**
 
