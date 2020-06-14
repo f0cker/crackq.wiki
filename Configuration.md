@@ -27,9 +27,10 @@ You can use the following commands to generate secure keys:
 
 *python3 -c 'import secrets; print(secrets.SystemRandom().getrandbits(128))'*
 
+
 Put your wordlists in /var/crackq/files, then move your modified config file to here:
 
-*cp ./crackq.conf /var/crackq/files/*
+*mv crackq.conf /var/crackq/files/*
 
 Then modify the config file to your needs, specifically pointing it to your wordlists and any additional rules.
 
