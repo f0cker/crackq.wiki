@@ -227,3 +227,9 @@ That's it you're all done with the installation/configuration! Run the docker co
 ```
 sudo docker-compose -f docker-compose.nvidia.yml up --build
 ```
+
+If you're local application authentication you will need to also add an initial admin account with the below command (follow the prompts):
+
+```
+sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
+```
