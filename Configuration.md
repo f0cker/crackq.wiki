@@ -22,10 +22,6 @@ SECRET_KEY: sz7UWKnhfyOT--HqFdd4fKCtiJBXuxghIGCkuncUERE
 You can use the following commands to generate secure keys:
 
 *python3 -c 'import secrets; print(secrets.token_urlsafe())'*
-
-*python3 -c 'import secrets; print(secrets.SystemRandom().getrandbits(128))'*
-
-
 Put your wordlists in /var/crackq/files, then move your modified config file to here:
 
 *mv crackq.conf /var/crackq/files/*
