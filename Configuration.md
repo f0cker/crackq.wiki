@@ -106,8 +106,25 @@ You can now stop the containers using CTRL-C and you are ready to setup authenti
 **Authentication Setup**
 ---------------
 
-There are currently 2 options for authentication - LDAP or SAML2. **If you don't have either of these setup in your network or you want to keep authentication for CrackQ segregated, there is a demo LDAP server docker container you can use (See Demo LDAP Configuration below).**
+There are currently 3 options for authentication - SQL, LDAP or SAML2. **There is a demo LDAP server docker container you can use (See Demo LDAP Configuration below).**
 
+
+**SQL Authentication Configuration**
+
+If you're using local application authentication you just need to set the following entry in the config file:
+
+```
+[auth]
+type: sql
+```
+
+You will need to also add an initial admin account with the below command (follow the prompts):
+
+```
+sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
+```
+
+...and that's it, skip to notification settings then run the application.
 
 **LDAP Configuration**
 
@@ -226,10 +243,4 @@ That's it you're all done with the installation/configuration! Run the docker co
 
 ```
 sudo docker-compose -f docker-compose.nvidia.yml up --build
-```
-
-If you're using local application authentication you will need to also add an initial admin account with the below command (follow the prompts):
-
-```
-sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
 ```
