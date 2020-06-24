@@ -17,8 +17,6 @@ You will also want to change the application's secret keys under [app]:
 ```
 [app]
 SECRET_KEY: sz7UWKnhfyOT--HqFdd4fKCtiJBXuxghIGCkuncUERE
-HMAC_SALT: 166455749188879049057922106953234148161
-BRAIN_PASS: 243951163586161906946308057438523291264
 ```
 
 You can use the following commands to generate secure keys:
