@@ -5,9 +5,10 @@
   <li>
 
      [Home](https://github.com/f0cker/crackq/wiki)
+
   </li>
   <li>
-    [Installation](https://github.com/f0cker/crackq/wiki/Installation)
+    <a href="https://github.com/f0cker/crackq/wiki/Installation">Installation
     <ul>
       <li>
         [Install on CentOS](https://github.com/f0cker/crackq/wiki/Install-on-CentOS)
