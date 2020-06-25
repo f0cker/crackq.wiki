@@ -21,6 +21,7 @@ A Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system
 * Multi-user support with privilege separation for jobs
 * Job queues with pause/restore/move
 * Detailed job stats/charts for active jobs
+* Always supports the latest Hashcat version
 * Email notifications when a hash cracks or job finishes
 * Automated Brain integration, Brain activates when it becomes efficient
 * Remote Python client
