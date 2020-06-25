@@ -1,6 +1,10 @@
 **Configuration**
 ------------
 
+
+![Docker Diagram](https://github.com/f0cker/crackq/blob/master/docs/docker_diagram.jpg)
+
+
 **CrackQ Config**
 
 Before running the application for the first time the config *crackq.conf* file will need to be completed relevant to the installation environment, setting the paths to the required files for cracking. The following changes are required before running the application for the first time:
