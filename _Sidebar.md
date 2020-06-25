@@ -3,7 +3,7 @@
 
 <ul>
   <li>
-    [Home](https://github.com/f0cker/crackq/wiki)
+    * [Home](https://github.com/f0cker/crackq/wiki)
   </li>
   <li>
     [Installation](https://github.com/f0cker/crackq/wiki/Installation)
