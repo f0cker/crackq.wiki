@@ -32,16 +32,16 @@
         <a href="https://github.com/f0cker/crackq/wiki/Authentication-Setup">Authentication Setup
         <ul>
           <li>
-            <a href="https://github.com/f0cker/crackq/wiki/SQL-Authentication-Configuration">SQL Authentication Configuration
+            <a href="https://github.com/f0cker/crackq/wiki/SQL-Authentication-Configuration">SQL
           </li>
           <li>
-            <a href="https://github.com/f0cker/crackq/wiki/LDAP-Configuration">LDAP Configuration
+            <a href="https://github.com/f0cker/crackq/wiki/LDAP-Configuration">LDAP
           </li>
           <li>
-            <a href="https://github.com/f0cker/crackq/wiki/SAML2-Configuration">SAML2 Configuration
+            <a href="https://github.com/f0cker/crackq/wiki/SAML2-Configuration">SAML2
           </li>
           <li>
-            <a href="https://github.com/f0cker/crackq/wiki/Demo-LDAP-Configuration">Demo LDAP Configuration
+            <a href="https://github.com/f0cker/crackq/wiki/Demo-LDAP-Configuration">Demo LDAP
           </li>
         </ul>
       </li>
