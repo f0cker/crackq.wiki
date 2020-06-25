@@ -3,15 +3,13 @@
 
 <ul>
   <li>
-
-     [Home](https://github.com/f0cker/crackq/wiki)
-
+    <a href="https://github.com/f0cker/crackq/wiki">
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Installation">Installation
     <ul>
       <li>
-        [Install on CentOS](https://github.com/f0cker/crackq/wiki/Install-on-CentOS)
+        <a href="https://github.com/f0cker/crackq/wiki/Install-on-CentOS">Install on CentOS
       </li>
       <li>
         [Install on Ubuntu](https://github.com/f0cker/crackq/wiki/Install-on-Ubuntu)
