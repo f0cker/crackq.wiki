@@ -12,7 +12,9 @@ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/dock
 sudo yum install docker-ce docker-ce-cli containerd.io
 ```
 
-**NOTE: Nvidia runtime support is required, so this is the reason for using the latest version from the repo above. It's not supported in the version from the Ubuntu repo, at the time of writing. Same goes for docker-compose**
+
+**NOTE: Nvidia runtime support is required, so this is the reason for using the latest version from the repo above. It's not supported in the version from the repo, at the time of writing. Same goes for docker-compose**
+
 
 **Install docker-compose**
 See here for latest version https://docs.docker.com/compose/install/#install-compose.
