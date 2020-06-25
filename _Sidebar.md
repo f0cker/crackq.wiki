@@ -35,10 +35,13 @@
             <a href="https://github.com/f0cker/crackq/wiki/SQL-Authentication-Configuration">SQL Authentication Configuration
           </li>
           <li>
+            <a href="https://github.com/f0cker/crackq/wiki/LDAP-Configuration">LDAP Configuration
           </li>
           <li>
+            <a href="https://github.com/f0cker/crackq/wiki/SAML2-Configuration"SAML2 Configuration
           </li>
           <li>
+            <a href="https://github.com/f0cker/crackq/wiki/Demo-LDAP-Configuration">Demo LDAP Configuration
           </li>
         </ul>
       </li>
