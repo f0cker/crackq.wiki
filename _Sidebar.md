@@ -4,6 +4,7 @@
 
 * [Home](https://github.com/f0cker/crackq/wiki)
 * [Installation](https://github.com/f0cker/crackq/wiki/Installation)
+> * [Install on CentOS](https://github.com/f0cker/crackq/wiki/Install-on-CentOS)
 * [Server Configuration](https://github.com/f0cker/crackq/wiki/Configuration)
 * [Admin Guide](https://github.com/f0cker/crackq/wiki/Admin-Guide)
 * [Troubleshooting](https://github.com/f0cker/crackq/wiki/Troubleshooting)
