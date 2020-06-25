@@ -3,7 +3,7 @@
 
 <ul>
   <li>
-    <a href="https://github.com/f0cker/crackq/wiki">
+    <a href="https://github.com/f0cker/crackq/wiki">Home
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Installation">Installation
@@ -12,27 +12,27 @@
         <a href="https://github.com/f0cker/crackq/wiki/Install-on-CentOS">Install on CentOS
       </li>
       <li>
-        [Install on Ubuntu](https://github.com/f0cker/crackq/wiki/Install-on-Ubuntu)
+        <a href="https://github.com/f0cker/crackq/wiki/Install-on-Ubuntu">Install on Ubuntu
       </li>
     </ul>
   </li>
   <li>
-    [Server Configuration](https://github.com/f0cker/crackq/wiki/Configuration)
+    <a href="https://github.com/f0cker/crackq/wiki/Configuration">Configuration
   </li>
   <li>
-    [Admin Guide](https://github.com/f0cker/crackq/wiki/Admin-Guide)
+    <a href="https://github.com/f0cker/crackq/wiki/Admin-Guide">Admin Guide
   </li>
   <li>
-    [Troubleshooting](https://github.com/f0cker/crackq/wiki/Troubleshooting)
+    <a href="https://github.com/f0cker/crackq/wiki/Troubleshooting">Troubleshooting
   </li>
   <li>
-    [Contributing](https://github.com/f0cker/crackq/wiki/Contributing)
+    <a href="https://github.com/f0cker/crackq/wiki/Contributing">Contributing
   </li>
   <li>
-    [Updating](https://github.com/f0cker/crackq/wiki/Updating)
+    <a href="https://github.com/f0cker/crackq/wiki/Updating">Updating
   </li>
   <li>
-    [Acknowledgements](https://github.com/f0cker/crackq/wiki/Acknowledgements)
+    <a href="https://github.com/f0cker/crackq/wiki/Acknowledgements">Acknowledgements
   </li>
 
 </ul>
