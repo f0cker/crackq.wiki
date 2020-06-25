@@ -1,3 +1,6 @@
+**Setup Docker**
+--------------
+
 **Install Docker CE on CentOS**
 
 ```
@@ -24,8 +27,11 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-
 sudo chmod +x /usr/local/bin/docker-compose
 ```
 
+<br>
+
 
 **Install Drivers**
+--------------
 
 To Install OpenCL drivers follow the guide here:
 https://github.com/intel/compute-runtime/blob/master/documentation/BUILD_Centos.md
