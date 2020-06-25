@@ -30,6 +30,17 @@
       </li>
       <li>
         <a href="https://github.com/f0cker/crackq/wiki/Authentication-Setup">Authentication Setup
+        <ul>
+          <li>
+            <a href="https://github.com/f0cker/crackq/wiki/SQL-Authentication-Configuration">SQL Authentication Configuration
+          </li>
+          <li>
+          </li>
+          <li>
+          </li>
+          <li>
+          </li>
+        </ul>
       </li>
       <li>
         <a href="https://github.com/f0cker/crackq/wiki/Notification-Settings">Notification Settings
