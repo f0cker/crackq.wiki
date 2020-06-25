@@ -55,7 +55,24 @@ TLS certs need to be placed here:
 Or if you really want to you can use self signed certs by using the below OpenSSL commands:
 
 ```
-<INSERT COMMANDS HERE>
+openssl x509 \
+       -in crackq.org.crt \
+       -signkey crackq.org.key \
+       -x509toreq -out crackq.org.csr
+
+openssl req \
+       -newkey rsa:4096 -nodes -keyout crackq.org.key \
+       -x509 -days 365 -out crackq.org.crt
+
+openssl x509 \
+       -signkey crackq.org.key \
+       -in crackq.org.csr \
+       -req -days 365 -out crackq.org.crt
+
+cp crackq.org.crt /var/crackq/files/nginx/conf.d/certificate.pem
+cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
+
+chown crackq:crackq /var/crackq/files/nginx/conf.d/ && chmod -R 660 /var/crackq/files/nginx/conf.d/ 
 ```
 
 Or if your box is on the public Internet (AWS EC2 for instance) you can use certbot/letsencrypt:
