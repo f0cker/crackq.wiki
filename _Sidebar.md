@@ -18,6 +18,26 @@
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Configuration">Configuration
+    <ul>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/CrackQ-Configuration">CrackQ Configuration
+      </li>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/NGINX-Configuration">NGINX Configuration
+      </li>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/Create-System-Benchmark">Create System Benchmarks
+      </li>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/Authentication-Setup">Authentication Setup
+      </li>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/Notification-Settings">Notification Settings
+      </li>
+      <li>
+        <a href="https://github.com/f0cker/crackq/wiki/Running-the-Application">Running the Application
+      </li>
+    </ul>
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Admin-Guide">Admin Guide
