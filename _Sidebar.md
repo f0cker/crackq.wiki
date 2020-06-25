@@ -38,7 +38,7 @@
             <a href="https://github.com/f0cker/crackq/wiki/LDAP-Configuration">LDAP Configuration
           </li>
           <li>
-            <a href="https://github.com/f0cker/crackq/wiki/SAML2-Configuration"SAML2 Configuration
+            <a href="https://github.com/f0cker/crackq/wiki/SAML2-Configuration">SAML2 Configuration
           </li>
           <li>
             <a href="https://github.com/f0cker/crackq/wiki/Demo-LDAP-Configuration">Demo LDAP Configuration
