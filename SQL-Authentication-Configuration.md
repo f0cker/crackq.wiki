@@ -1,0 +1,16 @@
+**SQL Authentication Configuration**
+
+If you're using local application authentication you just need to set the following entry in the config file:
+
+```
+[auth]
+type: sql
+```
+
+You will need to also add an initial admin account with the below command (follow the prompts):
+
+```
+sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
+```
+
+...and that's it, skip to notification settings then run the application.
