@@ -1,6 +1,8 @@
 **Install Docker CE on Ubuntu**
 
+
 Guide taken from here here: https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository:
+
 
 ```
 sudo apt-get install \
@@ -19,7 +21,9 @@ sudo apt-get install docker-ce
 ```
 
 **Install docker-compose**
-See here for latest version https://docs.docker.com/compose/install/#install-compose.
+
+See here for latest version *https://docs.docker.com/compose/install/#install-compose*.
+
 
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
@@ -29,13 +33,17 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 **Install Drivers**
 
+
 To Install OpenCL drivers follow the guide here:
+
 https://github.com/intel/compute-runtime/
 
 Or
 
 For Nvidia you will need the nvidia container runtime package installed. Follow the steps here:
+
 https://github.com/NVIDIA/nvidia-docker
+
 
 **Ubuntu Nvidia Runtime Install**
 ```
