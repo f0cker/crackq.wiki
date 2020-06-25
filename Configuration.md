@@ -7,8 +7,7 @@
 
 As you can see from the diagram, there are many parts to configure, but I've tried to simplify this as much as possible. The configuration should be done in the following order:
 
-* [CrackQ Configuration](https://github.com/f0cker/crackq/wiki/CrackQ-Configuration)
-* [CrackQ Configuration](https://github.com/f0cker/crackq/wiki/CrackQ-Configuration)
+
 *   [CrackQ Configuration](https://github.com/f0cker/crackq/wiki/CrackQ-Configuration)
 *   [NGINX Configuration](https://github.com/f0cker/crackq/wiki/NGINX-Configuration)
 *   [Create System Benchmarks](https://github.com/f0cker/crackq/wiki/Create-System-Benchmark)
