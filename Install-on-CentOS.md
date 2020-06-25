@@ -20,6 +20,7 @@ sudo yum install docker-ce docker-ce-cli containerd.io
 
 
 **Install docker-compose**
+
 See here for latest version https://docs.docker.com/compose/install/#install-compose.
 
 ```
@@ -40,6 +41,8 @@ Or
 
 For Nvidia you will need the nvidia container runtime package installed. Follow the steps here:
 https://github.com/NVIDIA/nvidia-docker
+
+
 **CentOS Nvidia Runtime Install**
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
