@@ -1,9 +1,9 @@
-* ![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_small.png)
+![CrackQ](https://github.com/f0cker/crackq/blob/master/docs/crackq_small.png)
 
 
 <ul>
   <li>
-    * [Home](https://github.com/f0cker/crackq/wiki)
+     [Home](https://github.com/f0cker/crackq/wiki)
   </li>
   <li>
     [Installation](https://github.com/f0cker/crackq/wiki/Installation)
