@@ -1,3 +1,7 @@
+**Setup Docker**
+--------------
+
+
 **Install Docker CE on Ubuntu**
 
 
@@ -32,9 +36,11 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 
 
+<br>
 
 
 **Install Drivers**
+--------------
 
 
 To Install OpenCL drivers follow the guide here:
