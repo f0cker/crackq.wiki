@@ -57,3 +57,5 @@ sudo docker-compose -f docker-compose.nvidia.yml up --build
 ```
 
 There are multiple docker-compose files to choose from, the above is for a setup using Nvidia, though you could alternatively use docker-compose.opencl.yml, docker-compose.amd.yml or docker-compose.dev.yml depending on your setup. Compose files with *wldapserver* will additionally boot the OpenLDAP container.
+
+You're now ready to create the system [benchmark](https://github.com/f0cker/crackq/wiki/Create-System-Benchmark), if you don't have one already.
