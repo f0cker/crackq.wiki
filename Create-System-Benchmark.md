@@ -15,4 +15,4 @@ sudo docker exec -it crackq python3 crackq/update_hashtypes.py
 
 The above scripts will create 2 files used by hashcat (/var/crackq/files/sys\_benchmark.txt & /var/crackq/files/hashm\_dict.json ). The benchmarking requirement will likely be removed in later versions.
 
-You can now stop the containers using CTRL-C and you are ready to setup authentication.
+You can now stop the containers using CTRL-C and you are ready to setup [authentication](https://github.com/f0cker/crackq/wiki/Authentication-Setup).
