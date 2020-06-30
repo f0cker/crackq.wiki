@@ -13,4 +13,4 @@ You will need to also add an initial admin account with the below command (follo
 sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
 ```
 
-...and that's it, skip to notification settings then run the application.
+...and that's it, skip to [notification](https://github.com/f0cker/crackq/wiki/Notification-Settings) settings then run the application.
