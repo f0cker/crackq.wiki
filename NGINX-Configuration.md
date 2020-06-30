@@ -36,7 +36,7 @@ openssl x509 \
 cp crackq.org.crt /var/crackq/files/nginx/conf.d/certificate.pem
 cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
 
-chown crackq:crackq /var/crackq/files/nginx/conf.d/ && chmod -R 660 /var/crackq/files/nginx/conf.d/ 
+chown crackq:crackq /var/crackq/files/nginx/conf.d/ && chmod -R sudo 660 /var/crackq/files/nginx/conf.d/ 
 ```
 
 Or if your box is on the public Internet (AWS EC2 for instance) you can use certbot/letsencrypt:
