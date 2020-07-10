@@ -3,13 +3,16 @@
 ERROR: The Compose file './docker-compose.nvidia.yml' is invalid because:
 Unsupported config option for services.crackq: 'runtime'
 ```
-This is due to the version of docker installed, you might have skipped step 1 and installed from the OS repo.
+This is likely due to the version of docker installed, you might have skipped step 1 and installed from the OS repo.
 
 ```
-ERROR: for crackq Cannot create container for service crackq: Unknown runtime specified nvidia
+ERROR: for crackq  Cannot create container for service crackq: Unknown runtime specified nvidia
 ```
 
-If you see the above error, there is an open issue with the latest Docker/Docker-compose version where docker-compose does not recognise the Nvidia runtime. Apply the workaround noted [here](https://github.com/docker/compose/issues/6691#issuecomment-515741713). Which is just adding the following to your */etc/docker/daemon.json* file:
+First of all check you have installed the NVidia container toolkit and runtime: https://github.com/NVIDIA/nvidia-docker
+
+
+If the error persists, there is an open issue with the latest Docker/Docker-compose version where docker-compose does not recognise the Nvidia runtime. Apply the workaround noted [here](https://github.com/docker/compose/issues/6691#issuecomment-515741713). Which is just adding the following to your */etc/docker/daemon.json* file:
 
 ```
 {
@@ -21,11 +24,6 @@ If you see the above error, there is an open issue with the latest Docker/Docker
     }
 }
 ```
-
-```
-ERROR: for crackq  Cannot create container for service crackq: Unknown runtime specified nvidia
-```
-Install the NVidia container toolkit and runtime: https://github.com/NVIDIA/nvidia-docker
 
 ```
 crackq      | FileNotFoundError: [Errno 2] No such file or directory: '/var/crackq/files/hashm_dict.json'
