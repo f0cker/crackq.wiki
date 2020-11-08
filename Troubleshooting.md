@@ -5,6 +5,8 @@ Unsupported config option for services.crackq: 'runtime'
 ```
 This is likely due to the version of docker installed, you might have skipped step 1 and installed from the OS repo.
 
+
+
 ```
 ERROR: for crackq  Cannot create container for service crackq: Unknown runtime specified nvidia
 ```
@@ -25,11 +27,15 @@ If the error persists, there is an open issue with the latest Docker/Docker-comp
 }
 ```
 
+
+
 ```
 crackq      | FileNotFoundError: [Errno 2] No such file or directory: '/var/crackq/files/hashm_dict.json'
 ```
 
 This is because you haven't run the benchmark script (see above), the benchmark creates a file listing all supported hashtypes and their benchmark speed into a file, which is needed by CrackQ. In a pinch you can ask it to copy the default benchmark file, but this is obviously not a good choice as all the brain callibration will be off.
+
+
 
 ```
 sqlalchemy.exc.OperationalError: (sqlite3.OperationalError)
