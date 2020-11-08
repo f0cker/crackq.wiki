@@ -1,10 +1,14 @@
-**Admin Guide**
+### Running the application
 
 ![Docker Diagram](https://github.com/f0cker/crackq/blob/master/docs/docker_diagram.jpg)
 
 To start the application use the following
 
-```docker-compose -f docker-compose.nvidia.yml up --build```
+```docker-compose -f docker-compose.nvidia.yml up```
+
+Or to demonise:
+
+```docker-compose -f docker-compose.nvidia.yml up -d```
 
 To wipe all images/containers and start fresh build use:
 
