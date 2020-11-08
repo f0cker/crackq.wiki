@@ -25,7 +25,11 @@ The NGINX container is setup to use fail2ban to restrict brute force guessing ag
 
 ```sudo docker exec —-user root -it nginx fail2ban-client get nginx-http-auth```
 
+```sudo docker exec —-user root -it nginx fail2ban-client set nginx-http-auth unbanip x.x.x.x```
+
 ```sudo docker exec —-user root -it nginx fail2ban-client unban —all```
+
+
 
 ---------
 **User Guide**
