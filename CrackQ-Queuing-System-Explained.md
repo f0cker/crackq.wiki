@@ -18,6 +18,10 @@ There will be at least one additional queue included at a future date to handle 
 
 If you ever experience any unexpected issues with the queuing, the best workaround is to disable the brain during job creation.
 
+### Queues
+
+Each queue has 3 states/lists; Started, Complete or Finished. When a job is stopped or complete it can be found in the Complete list.
+
 ### The Job Life-cycle
 
 Each queue has a worker assigned to it, within it's own process handled by Circusd. The worker, when idle, will check for queued jobs and run them. There are 4 states for jobs in the main/default queue, this information is visible under the 'CrackQ State' key/value in the job details:<ul>
