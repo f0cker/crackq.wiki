@@ -8,7 +8,7 @@ CrackQ uses Redis for queuing, there are currently 3 queues:
 default - This is the main queue which you see in the GUI.
 </li>
 <li>
-speed_check - This is a hidden queue which runs as soon as a job is added to the main queue. It triggers a pause operation in the main queue while it performs a *show* check and a *speed_only* check. 
+speed_check - This is a hidden queue which runs as soon as a job is added to the main queue. It triggers a pause operation in the main queue while it performs a **show check and a **speed_only check. 
 </li>
 <li>
 reports - This queue handles the processing of a password analysis report request.
