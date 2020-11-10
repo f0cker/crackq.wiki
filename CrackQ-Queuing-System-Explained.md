@@ -20,7 +20,20 @@ If you ever experience any unexpected issues with the queuing, the best workarou
 
 ### The Job Life-cycle
 
-
+Each queue has a worker assigned to it, within it's own process handled by Circusd. The worker, when idle, will check for queued jobs and run them. There are 4 states for jobs in the main/default queue, this information is visible under the 'CrackQ State' key/value in the job details:<ul>
+<li>
+Run/Restored - job is currently set to run
+</li>
+<li>
+Delete - job is marked for deletion, this may take up to a minute to clear down the Hashcat state
+</li>
+<li>
+Stop - job is marked to stop, this may take up to a minute to clear down the Hashcat state
+</li>
+<li>
+Pause - job has been marked to pause, due to the addition of a new job which is undergoing a speed check
+</li>
+</ul>
 
 
 ---------
