@@ -2,7 +2,7 @@
 
 ![Docker Diagram](https://github.com/f0cker/crackq/blob/master/docs/docker_diagram.jpg)
 
-CrackQ uses Redis for queuing, there are currently 3 queues:
+CrackQ uses Redis for queuing, there are currently 3 queues all using FIFO:
 <ul>
 <li>
 default - This is the main queue which you see in the GUI.
