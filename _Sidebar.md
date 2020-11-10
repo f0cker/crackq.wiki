@@ -26,9 +26,6 @@
         <a href="https://github.com/f0cker/crackq/wiki/NGINX-Configuration">NGINX Configuration
       </li>
       <li>
-        <a href="https://github.com/f0cker/crackq/wiki/Create-System-Benchmark">Create System Benchmarks
-      </li>
-      <li>
         <a href="https://github.com/f0cker/crackq/wiki/Authentication-Setup">Authentication Setup
         <ul>
           <li>
@@ -58,6 +55,9 @@
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Troubleshooting">Troubleshooting
+  </li>
+  <li>
+    <a href="https://github.com/f0cker/crackq/wiki/Create-System-Benchmark">Create System Benchmarks
   </li>
   <li>
     <a href="https://github.com/f0cker/crackq/wiki/Contributing">Contributing
