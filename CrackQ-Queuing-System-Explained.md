@@ -16,7 +16,7 @@ reports - This queue handles the processing of a password analysis report reques
 </ul>
 There will be at least one additional queue included at a future date to handle low priority jobs that should only crack during idle time.
 
-
+If you ever experience any unexpected issues with the queuing, the best workaround is to disable the brain during job creation.
 
 ### The Job Life-cycle
 
