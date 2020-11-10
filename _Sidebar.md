@@ -54,6 +54,9 @@
     <a href="https://github.com/f0cker/crackq/wiki/Admin-Guide">Admin Guide
   </li>
   <li>
+    <a href="https://github.com/f0cker/crackq/wiki/User-Guide">User Guide
+  </li>
+  <li>
     <a href="https://github.com/f0cker/crackq/wiki/Troubleshooting">Troubleshooting
   </li>
   <li>
