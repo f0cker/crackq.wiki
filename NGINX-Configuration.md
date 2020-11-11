@@ -57,25 +57,3 @@ sudo docker-compose -f docker-compose.nvidia.yml up --build
 ```
 
 There are multiple docker-compose files to choose from, the above is for a setup using Nvidia, though you could alternatively use docker-compose.opencl.yml, docker-compose.amd.yml or docker-compose.dev.yml depending on your setup. Compose files with *wldapserver* will additionally boot the OpenLDAP container.
-
-You're now ready to create the system [benchmark](https://github.com/f0cker/crackq/wiki/Create-System-Benchmark), if you don't have one already.
-
-Note:
-There is an open issue with the latest Docker/Docker-compose version where docker-compose does not recognise the Nvidia runtime. If you see this error:
-
-```
-ERROR: for crackq Cannot create container for service crackq: Unknown runtime specified nvidia
-```
-
-Apply the workaround noted [here](https://github.com/docker/compose/issues/6691#issuecomment-515741713). Which is just adding the following to your */etc/docker/daemon.json* file:
-
-```
-{
-    "runtimes": {
-        "nvidia": {
-            "path": "/usr/bin/nvidia-container-runtime",
-            "runtimeArgs": []
-        }
-    }
-}
-```
