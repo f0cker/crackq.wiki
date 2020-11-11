@@ -20,7 +20,7 @@ If you ever experience any unexpected issues with the queuing, the best workarou
 
 ### Queues
 
-Each queue has 3 registries/lists; Started, Complete or Finished. When a job is stopped or complete it can be found in the Complete list.
+Each queue has 3 registries/lists; Started, Complete or Failed. When a job is stopped or complete it can be found in the Complete list etc.
 
 ### The Job Life-cycle
 
