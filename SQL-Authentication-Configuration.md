@@ -1,6 +1,6 @@
 **SQL Authentication Configuration**
 
-If you're using local application authentication you just need to set the following entry in the config file:
+If you're using local application authentication you just need to set the following entry in the config file (default in the example crackq.conf):
 
 ```
 [auth]
