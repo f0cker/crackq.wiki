@@ -10,7 +10,6 @@ As you can see from the diagram, there are many parts to configure, but I've tri
 
 *   [CrackQ Configuration](https://github.com/f0cker/crackq/wiki/CrackQ-Configuration)
 *   [NGINX Configuration](https://github.com/f0cker/crackq/wiki/NGINX-Configuration)
-*   [Create System Benchmarks](https://github.com/f0cker/crackq/wiki/Create-System-Benchmark)
 *   [Authentication Setup](https://github.com/f0cker/crackq/wiki/Authentication-Setup)
 *   [Notification Settings](https://github.com/f0cker/crackq/wiki/Notification-Settings)
 *   [Running the Application](https://github.com/f0cker/crackq/wiki/Running-the-Application)
