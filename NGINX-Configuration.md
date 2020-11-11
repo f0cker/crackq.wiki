@@ -33,10 +33,10 @@ openssl x509 \
        -in crackq.org.csr \
        -req -days 365 -out crackq.org.crt
 
-cp crackq.org.crt /var/crackq/files/nginx/conf.d/certificate.pem
-cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
+sudo cp crackq.org.crt /var/crackq/files/nginx/conf.d/certificate.pem
+sudo cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
 
-chown crackq:crackq /var/crackq/files/nginx/conf.d/ && sudo chmod -R 660 /var/crackq/files/nginx/conf.d/ 
+sudo chown crackq:crackq /var/crackq/files/nginx/conf.d/ && sudo chmod -R 660 /var/crackq/files/nginx/conf.d/ 
 ```
 
 Or if your box is on the public Internet (AWS EC2 for instance) you can use certbot/letsencrypt:
