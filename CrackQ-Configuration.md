@@ -26,7 +26,9 @@ python3 -c 'import secrets; print(secrets.token_urlsafe())'
 Put your wordlists in /var/crackq/files, then move your modified config file to here:
 
 ```
-mv crackq.conf /var/crackq/files/
+sudo mv crackq.conf /var/crackq/files/
+sudo chown crackq:crackq /var/crackq/files/crackq.conf
+sudo chmod 640 /var/crackq/files/crackq.conf
 ```
 
 Then modify the config file to your needs, specifically pointing it to your wordlists and any additional rules.
