@@ -21,11 +21,11 @@ Some admin scripts are included under /utils, these are very rough small scripts
 
 The NGINX container is setup to use fail2ban to restrict brute force guessing against the login page. If a user is unable to access the application and you don't know why, this is probably the reason, it will block the offending IP address after 10 consecutive failed authentication requests. The below commands will help you troubleshoot in this case:
 
-```sudo docker exec —-user root -it nginx fail2ban-client status```
+```sudo docker exec --user root -it nginx fail2ban-client status```
 
-```sudo docker exec —-user root -it nginx fail2ban-client get nginx-http-auth```
+```sudo docker exec --user root -it nginx fail2ban-client get nginx-http-auth```
 
-```sudo docker exec —-user root -it nginx fail2ban-client set nginx-http-auth unbanip x.x.x.x```
+```sudo docker exec --user root -it nginx fail2ban-client set nginx-http-auth unbanip x.x.x.x```
 
 ```sudo docker exec —-user root -it nginx fail2ban-client unban —all```
 
