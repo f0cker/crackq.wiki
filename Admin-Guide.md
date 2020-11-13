@@ -30,6 +30,7 @@ The NGINX container is setup to use fail2ban to restrict brute force guessing ag
 ```sudo docker exec --user root -it nginx fail2ban-client unban —all```
 
 
+Note: if you receive the error 'Error: No such container: —-user' replace the double dash (--)
 
 ---------
 
