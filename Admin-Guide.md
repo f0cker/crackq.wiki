@@ -43,3 +43,5 @@ The following files are used during operation for logging and state management:
 * /var/crackq/logs/crackq.log - log file
 * /var/crackq/logs/crackqdb.sqlite - sqlite user db
 * /var/crackq/logs/crackq.conf - config file
+
+There are a bunch of scripts under /utils that may be useful for further debugging or clearing queues.
