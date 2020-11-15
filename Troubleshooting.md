@@ -1,4 +1,13 @@
 ## Troubleshooting
+
+```
+ERROR: for crackq  Cannot start service crackq: OCI runtime create failed: container_linux.go:346: starting container process caused "process_linux.go:449: container init caused \"process_linux.go:432: running prestart hook 1 caused \\\"error running hook: exit status 1, stdout: , stderr: nvidia-container-cli: initialization error: nvml error: driver not loaded\\\\n\\\"\"": unknown
+ERROR: Encountered errors while bringing up the project.
+```
+
+This was fixed by updating the Nvidia drivers, some drivers are not compatible with certain docker-compose versions.
+
+
 ```
 ERROR: The Compose file './docker-compose.nvidia.yml' is invalid because:
 Unsupported config option for services.crackq: 'runtime'
