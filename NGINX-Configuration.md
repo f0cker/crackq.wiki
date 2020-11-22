@@ -16,7 +16,9 @@ TLS certs need to be placed here:
 /var/crackq/files/nginx/conf.d/private.pem
 ```
 
-Or if you really want to you can use self signed certs by using the below OpenSSL commands:
+OR
+
+If you really want to you can use self signed certs by using the below OpenSSL commands:
 
 ```
 openssl x509 \
@@ -39,7 +41,9 @@ sudo cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
 sudo chown crackq:crackq /var/crackq/files/nginx/conf.d/ && sudo chmod -R 660 /var/crackq/files/nginx/conf.d/ 
 ```
 
-Or if your box is on the public Internet (AWS EC2 for instance) you can use certbot/letsencrypt:
+OR
+
+If your box is on the public Internet (AWS EC2 for instance) you can use certbot/letsencrypt:
 
 ```
 sudo apt-get install python-certbot
