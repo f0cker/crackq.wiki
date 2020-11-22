@@ -16,6 +16,7 @@ TLS certs need to be placed here:
 /var/crackq/files/nginx/conf.d/private.pem
 ```
 
+
 OR
 
 If you really want to you can use self signed certs by using the below OpenSSL commands:
