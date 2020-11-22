@@ -1,7 +1,7 @@
 **NGINX Config**
 
 To configure nginx, all config files are loaded from /var/crackq/files/nginx/, example configuration files are provided in ./cfg.
-You will need to update the nginx config for your environment. This should just be a matter of editing the following line in ./cfg/crackq_nginx.conf and adding your cert file/key:
+You will need to update the nginx config for your environment. This should just be a matter of editing the following line in ./cfg/crackq_nginx.conf to your chosen domain name and adding your cert file/key:
 
 ```
 server_name crackq.org;
