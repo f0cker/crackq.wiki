@@ -5,7 +5,7 @@
 A Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system.
 
 ## CrackQ Demo Video
-<video src="https://f0cker.github.io/crackq/CrackQDemo.mp4" poster="https://f0cker.github.io/crackq/crackq_dash1.png" controls preload></video>
+<video src="https://f0cker.github.io/crackq/CrackQDemo.mp4" poster="https://f0cker.github.io/crackq/crackq_dash1.png" controls="true" allowfullscreen="true" preload></video>
 
 [![CrackQ Demo](https://f0cker.github.io/crackq/crackq_dash1.png)](https://f0cker.github.io/crackq/CrackQDemo.mp4)
 
