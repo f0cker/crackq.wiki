@@ -7,7 +7,11 @@ You will need to update the nginx config for your environment. This should just 
 server_name crackq.org;
 ```
 
-This file will then be copied to */var/crackq/files/nginx/* during installation.
+This file will then be copied to */var/crackq/files/nginx/* during installation if you configured it before running the install script. If not, do it manually:
+
+```
+sudo cp ./cfg/crackq_nginx.conf /var/crackq/files/nginx/
+```
 
 TLS certs need to be placed here:
 
