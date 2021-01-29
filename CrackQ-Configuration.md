@@ -1,6 +1,6 @@
 **CrackQ Config**
 
-Before running the application for the first time the config file *crackq.conf* will need to be completed relevant to the installation environment, setting the paths to the required files for cracking. The following changes are required before running the application for the first time:
+Before running the application for the first time the config file *./crackq/crackq.conf* will need to be completed relevant to the installation environment, setting the paths to the required files for cracking. The following changes are required before running the application for the first time:
 
 ```
 [wordlists]
@@ -23,7 +23,7 @@ python3 -c 'import secrets; print(secrets.token_urlsafe())'
 ```
 
 
-Put your wordlists in /var/crackq/files, then move your modified config file to here:
+Put your wordlists in /var/crackq/files, then move your modified config file there too:
 
 ```
 sudo mv crackq.conf /var/crackq/files/
