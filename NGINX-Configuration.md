@@ -26,14 +26,14 @@ OR
 If you really want to you can use self signed certs by using the below OpenSSL commands:
 
 ```
+openssl req \
+       -newkey rsa:4096 -nodes -keyout crackq.org.key \
+       -x509 -days 365 -out crackq.org.crt
+
 openssl x509 \
        -in crackq.org.crt \
        -signkey crackq.org.key \
        -x509toreq -out crackq.org.csr
-
-openssl req \
-       -newkey rsa:4096 -nodes -keyout crackq.org.key \
-       -x509 -days 365 -out crackq.org.crt
 
 openssl x509 \
        -signkey crackq.org.key \
