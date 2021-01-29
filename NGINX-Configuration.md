@@ -43,7 +43,7 @@ openssl x509 \
 sudo cp crackq.org.crt /var/crackq/files/nginx/conf.d/certificate.pem
 sudo cp crackq.org.key /var/crackq/files/nginx/conf.d/private.pem
 
-sudo chown crackq:crackq /var/crackq/files/nginx/conf.d/ && sudo chmod -R 660 /var/crackq/files/nginx/conf.d/ 
+sudo chown -R crackq:crackq /var/crackq/files/nginx/ && sudo chmod -R 660 /var/crackq/files/nginx/ 
 ```
 
 OR
