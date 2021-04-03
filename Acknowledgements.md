@@ -17,4 +17,5 @@ Amin Moralic
 
 ...and of course:
 Hashcat!
+
 Rich5 - PyHashcat
