@@ -15,7 +15,10 @@ A Python 3 REST API & JS GUI for managing Hashcat crack jobs in a queuing system
 ## Sample Report Images 
 
 ![AD Password analysis stacked donut chart]
-![Password analysis report Geo-location chart](https://github.com/f0cker/pypal/blob/dev/tests/test_donut.svg)
+(https://github.com/f0cker/pypal/blob/dev/tests/test_donut.svg)
+
+![Password analysis report Geo-location chart]
+(https://github.com/f0cker/crackq/blob/master/docs/password_analysis.png)
 
 ![Password analysis report Top 10 passwords based on City names](https://github.com/f0cker/crackq/blob/master/docs/password_chart.png)
 
