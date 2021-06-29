@@ -1,6 +1,6 @@
 INCOMPLETE
 
-Always backup your config files before updating.
+Always backup your config files before updating, including the crackqdb.sqlite database.
 
 CrackQ is configured to use the latest stable Haschat release, if you want to use the latest from git edit the file ./docker/common/setup.sh (commenting out the stable install lines and uncomment the git repo latest):
 
