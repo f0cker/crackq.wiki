@@ -12,4 +12,11 @@ tar xvfz v*.tar.gz && mv hashcat-* hashcat
 #git clone https://github.com/hashcat/hashcat.git
 ```
 
+
+If you see any error like the below message, you may just need to delete the __pycache__ files and brain dump files from the previous install:
+
+```
+ Permission denied: '/opt/crackq/crackq/__pycache__/
+```
+
 The SQLite database is located at /var/crackq/files/crackqdb.sqlite and should automatically migrate previous database schemas when updating. However, if you experience any problems you can try the following:
