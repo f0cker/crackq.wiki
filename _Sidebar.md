@@ -60,7 +60,7 @@
 <a href="https://github.com/f0cker/crackq/wiki/Tasks-&-Templates">CrackQ Queuing System Explained
 </li>
 <li>
-<a href="https://github.com/f0cker/crackq/wiki/CrackQ-Queuing-System-Explained">Tasks & Templates
+<a href="https://github.com/f0cker/crackq/wiki/Tasks-&-Templates">Tasks & Templates
 </li>
 </ul
   </li>
