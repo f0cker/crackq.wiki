@@ -31,7 +31,7 @@ tar xvfz v*.tar.gz && mv hashcat-* hashcat
 ```
 
 
-If you see any error like the below message when updating your installation, you may just need to delete the __pycache__ files and brain dump files from the previous install:
+If you see any error like the below message when updating your installation, you may just need to delete the __pycache__ directory. There may also be brain dump files (brain.*) and core dumps (core.*, created by hashcat if it crashes) from the previous install:
 
 ```
  Permission denied: '/opt/crackq/crackq/__pycache__/
