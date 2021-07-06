@@ -8,12 +8,12 @@ To update your installation the process should be as follows.
 
 Kill the docker containers then remove the containers and images:
 ```
-docker system prune --all
+sudo docker system prune --all
 ```
 
 Then just rerun the installation script:
 ```
-./install.sh docker/nvidia/centos (or which ever build you chose)
+sudo ./install.sh docker/nvidia/centos (or which ever build you chose)
 ```
 
 The database should migrate automatically keeping your users, sessions and templates. The Jobs and Queues will be cleared though.
