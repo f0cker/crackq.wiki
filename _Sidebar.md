@@ -57,7 +57,7 @@
     <a href="https://github.com/f0cker/crackq/wiki/User-Guide">User Guide
 <ul>
 <li>
-<a href="https://github.com/f0cker/crackq/wiki/Tasks-&-Templates">CrackQ Queuing System Explained
+<a href="https://github.com/f0cker/crackq/wiki/CrackQ-Queuing-System-Explained">CrackQ Queuing System Explained
 </li>
 <li>
 <a href="https://github.com/f0cker/crackq/wiki/Tasks-&-Templates">Tasks & Templates
