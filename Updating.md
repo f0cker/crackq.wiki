@@ -2,7 +2,7 @@ INCOMPLETE
 
 Always backup your config files before updating, including the crackqdb.sqlite database.
 
-*Updating
+*Updating*
 
 To update your installation the process should be as follows.
 
