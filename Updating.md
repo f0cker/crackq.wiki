@@ -2,6 +2,24 @@ INCOMPLETE
 
 Always backup your config files before updating, including the crackqdb.sqlite database.
 
+**Updating
+
+To update your installation the process should be as follows.
+
+Kill the docker containers then remove the containers and images:
+```
+docker system prune --all
+```
+
+Then just rerun the installation script:
+```
+./install.sh docker/nvidia/centos (or which ever build you chose)
+```
+
+The database should migrate automatically keeping your users, sessions and templates. The Jobs and Queues will be cleared though.
+
+**Notes
+
 CrackQ is configured to use the latest stable Haschat release, if you want to use the latest from git edit the file ./docker/common/setup.sh (commenting out the stable install lines and uncomment the git repo latest):
 
 ```
