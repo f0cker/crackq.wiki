@@ -7,7 +7,7 @@ If you're using local application authentication you just need to set the follow
 type: sql
 ```
 
-You will need to also add an initial admin account with the below command (follow the prompts):
+You will need to also add an initial admin account with the below command and follow the prompts. Note the containers need to be running from the previous step:
 
 ```
 sudo docker exec -it crackq /usr/bin/python3 /opt/crackq/build/crackq/add_admuser.py
