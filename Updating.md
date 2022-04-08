@@ -6,6 +6,8 @@ Always backup your config files before updating, including the crackqdb.sqlite d
 
 To update your installation the process should be as follows.
 
+Download the latest version.
+
 Kill the docker containers then remove the containers and images:
 ```
 sudo docker system prune --all
