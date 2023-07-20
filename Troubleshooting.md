@@ -70,7 +70,7 @@ sudo docker exec -it crackq /bin/bash
 To enable debugging use the following command:
 
 ```
-sudo docker exec -it crackq /bin/sed -i 's/INFO/DEBUG/g' /opt/crackq/build/crackq/log_config.ini
+sudo docker exec --user root -it crackq /bin/sed -i 's/INFO/DEBUG/g' /opt/crackq/build/crackq/log_config.ini
 ```
 **Beware this is very verbose.**
 
