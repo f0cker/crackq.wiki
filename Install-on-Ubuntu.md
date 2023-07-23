@@ -45,7 +45,14 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 To Install OpenCL drivers follow the guide here:
 
-https://github.com/intel/compute-runtime/
+https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2023-0/apt.html
+
+```
+wget -O- https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS.PUB | gpg --dearmor | sudo tee /usr/share/keyrings/oneapi-archive-keyring.gpg > /dev/null
+echo "deb [signed-by=/usr/share/keyrings/oneapi-archive-keyring.gpg] https://apt.repos.intel.com/oneapi all main" | sudo tee /etc/apt/sources.list.d/oneAPI.list
+sudo apt update
+sudo apt install intel-oneapi-runtime-libs intel-oneapi-runtime-opencl
+```
 
 Or
 
