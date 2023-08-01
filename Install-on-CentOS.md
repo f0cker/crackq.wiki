@@ -1,3 +1,5 @@
+**THIS PAGE IS NOW DEPRECIATED DUE TO CENTOS BEING EOL**
+
 **Setup Docker**
 --------------
 
