@@ -9,7 +9,7 @@
     <a href="https://github.com/f0cker/crackq/wiki/Installation">Installation
     <ul>
       <li>
-        <a href="https://github.com/f0cker/crackq/wiki/Install-on-CentOS">Install on CentOS
+        <a href="https://github.com/f0cker/crackq/wiki/Install-on-CentOS">Install on CentOS (Depreciated)
       </li>
       <li>
         <a href="https://github.com/f0cker/crackq/wiki/Install-on-Ubuntu">Install on Ubuntu
