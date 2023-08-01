@@ -88,11 +88,6 @@ When you have finished the pre-installation you then need to run the install scr
 sudo ./install.sh docker/opencl/ubuntu
 ```
 
-OR
-
-```
-sudo ./install.sh docker/nvidia/centos
-```
 
 After this the docker images will be built. However, some configuration is needed before launching. See the [Configuration](https://github.com/f0cker/crackq/wiki/Configuration) page for the next steps.
 
