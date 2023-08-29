@@ -15,7 +15,7 @@ Download the latest version.
 
 Then just rerun the installation script:
 ```
-sudo ./install.sh docker/nvidia/centos (or which ever build you chose)
+sudo ./install.sh docker/nvidia/ubuntu (or which ever build you chose)
 ```
 
 The database should migrate automatically keeping your users, sessions and templates. The Jobs and Queues will be cleared though.
