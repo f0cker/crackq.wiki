@@ -35,7 +35,9 @@ https://github.com/NVIDIA/nvidia-docker
 
 **Ubuntu Nvidia Runtime Install**
 
-The Nvidia Runtime container toolkit is required to pass the GPUs through to the Docker containers.
+The Nvidia Runtime container toolkit is required to pass the GPUs through to the Docker containers. See here for possible changes if install fails:
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
+
 
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
