@@ -4,7 +4,9 @@
 
 **Install Docker CE on Ubuntu**
 
-Follow the guide here to install docker/docker-compose
+Follow the guide here to install docker/docker-compose:
+
+https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 
 <br>
 
