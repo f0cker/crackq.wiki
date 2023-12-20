@@ -8,6 +8,8 @@ Follow the guide here to install docker/docker-compose:
 
 https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 
+Note: ensure the compose plugin (docker-compose-plugin) is installed during this process
+
 <br>
 
 
