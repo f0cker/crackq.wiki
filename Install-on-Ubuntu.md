@@ -30,11 +30,6 @@ sudo apt install intel-oneapi-runtime-libs intel-oneapi-runtime-opencl
 
 Or
 
-For Nvidia you will need the nvidia container runtime package installed. Follow the steps here:
-
-https://github.com/NVIDIA/nvidia-docker
-
-
 **Ubuntu Nvidia Runtime Install**
 
 The Nvidia Runtime container toolkit is required to pass the GPUs through to the Docker containers. See here for possible changes if install fails:
