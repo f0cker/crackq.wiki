@@ -4,11 +4,11 @@
 
 To start the application use the following
 
-```sudo docker-compose -f docker-compose.nvidia.yml up```
+```sudo docker compose -f docker-compose.nvidia.yml up```
 
 Or to demonise:
 
-```sudo docker-compose -f docker-compose.nvidia.yml up -d```
+```sudo docker compose -f docker-compose.nvidia.yml up -d```
 
 To wipe all images/containers and start fresh build use:
 
