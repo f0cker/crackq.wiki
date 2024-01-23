@@ -55,6 +55,11 @@ Or
 **Installation**
 --------------
 
+Start with cloning the repo or download and extract the latest release:
+
+```git clone https://github.com/f0cker/crackq```
+
+
 When you have finished the pre-installation you then need to run the install script. It requires just one argument which is your preferred driver/os setup. This is the OS used by the docker container so it doesn't necessarily need to be the same as the host OS:
 
 ```
