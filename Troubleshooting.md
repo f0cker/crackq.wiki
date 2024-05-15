@@ -39,11 +39,13 @@ sudo docker run -it nvidia-ubuntu pyhashcat/hashcat/hashcat -b -m 1000
 
 ### Some known errors and fixes
 
-Your first step (after enabling debugging) if everything is up and running, but your jobs are not running correctly should be to disable the brain functionality. This area of the application adds a lot of complexity and can cause the error messages to be hidden from the debug output. The best way to completely disable the brain is via the config (as of version 0.1.3) but adding the following entry under \[misc\]:
+Your first step (after enabling debugging) if everything is up and running, but your jobs are not running correctly, should be to disable the brain functionality. This area of the application adds a lot of complexity and can cause the error messages to be hidden from the debug output. The best way to completely disable the brain is via the config (as of version 0.1.3) by adding the following entry under \[misc\]:
 
 ```
 disable_brain: True
 ```
+
+If your Crackq version is older than 0.1.3 this can only be done per job, by ticking the 'Disable brain' option.
 
 
 ```
