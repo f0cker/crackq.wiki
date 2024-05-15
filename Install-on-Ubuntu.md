@@ -77,23 +77,3 @@ sudo ./install.sh docker/nvidia/ubuntu
 ```
 
 After this the docker images will be built. However, some configuration is needed before launching. See the [Configuration](https://github.com/f0cker/crackq/wiki/Configuration) page for the next steps.
-
-**Note:**
-There is an open issue with some versions of Docker/Docker-compose where docker-compose does not recognise the Nvidia runtime. If you see this error:
-
-```
-ERROR: for crackq Cannot create container for service crackq: Unknown runtime specified nvidia
-```
-
-Apply the workaround noted [here](https://github.com/docker/compose/issues/6691#issuecomment-515741713). Which is just adding the following to your */etc/docker/daemon.json* file:
-
-```
-{
-    "runtimes": {
-        "nvidia": {
-            "path": "/usr/bin/nvidia-container-runtime",
-            "runtimeArgs": []
-        }
-    }
-}
-```
