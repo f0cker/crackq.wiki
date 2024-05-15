@@ -48,12 +48,15 @@ disable_brain: True
 If your Crackq version is older than 0.1.3 this can only be done per job, by ticking the 'Disable brain' option.
 
 
+
+If you see the following error:
+
 ```
 ERROR: for crackq  Cannot start service crackq: OCI runtime create failed: container_linux.go:346: starting container process caused "process_linux.go:449: container init caused \"process_linux.go:432: running prestart hook 1 caused \\\"error running hook: exit status 1, stdout: , stderr: nvidia-container-cli: initialization error: nvml error: driver not loaded\\\\n\\\"\"": unknown
 ERROR: Encountered errors while bringing up the project.
 ```
 
-This was fixed by updating the Nvidia drivers, some drivers are not compatible with certain docker-compose versions.
+This is usually fixed by updating the Nvidia drivers, some drivers are not compatible with certain docker-compose versions.
 
 
 ```
