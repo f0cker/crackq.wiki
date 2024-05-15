@@ -39,6 +39,13 @@ sudo docker run -it nvidia-ubuntu pyhashcat/hashcat/hashcat -b -m 1000
 
 ### Some known errors and fixes
 
+Your first step (after enabling debugging) if everything is up and running, but your jobs are not running correctly should be to disable the brain functionality. This area of the application adds a lot of complexity and can cause the error messages to be hidden from the debug output. The best way to completely disable the brain is via the config (as of version 0.1.3) but adding the following entry under \[misc\]:
+
+```
+disable_brain: True
+```
+
+
 ```
 ERROR: for crackq  Cannot start service crackq: OCI runtime create failed: container_linux.go:346: starting container process caused "process_linux.go:449: container init caused \"process_linux.go:432: running prestart hook 1 caused \\\"error running hook: exit status 1, stdout: , stderr: nvidia-container-cli: initialization error: nvml error: driver not loaded\\\\n\\\"\"": unknown
 ERROR: Encountered errors while bringing up the project.
