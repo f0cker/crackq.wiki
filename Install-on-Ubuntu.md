@@ -49,7 +49,7 @@ sudo nvidia-ctk runtime configure --runtime=docker
 sudo systemctl restart docker
 ```
 
-See here for possible changes if installing with the above commands fails:
+If installing with the above commands fails, see here for possible changes:
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
 
 Or
