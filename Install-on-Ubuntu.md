@@ -35,9 +35,7 @@ https://www.nvidia.com/en-gb/geforce/drivers/
 
 **Ubuntu Nvidia Runtime Install**
 
-The Nvidia Runtime container toolkit is required to pass the GPUs through to the Docker containers. See here for possible changes if install fails:
-https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
-
+The Nvidia Runtime container toolkit is required to pass the GPUs through to the Docker containers
 
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
@@ -50,6 +48,9 @@ sudo apt-get install nvidia-container-runtime
 sudo nvidia-ctk runtime configure --runtime=docker
 sudo systemctl restart docker
 ```
+
+See here for possible changes if installing with the above commands fails:
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
 
 Or
 
